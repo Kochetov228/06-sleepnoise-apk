@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20ua29jaGV0b3YyMjguc2xlZXBub2lzZTsKCi8qKiBCdWlsdC1pbiBzbGVlcCBzb3VuZHMuIEFsbCBvZiB0aGVtIGFyZSBzeW50aGVzaXplZCBpbiByZWFsIHRpbWUuICovCnB1YmxpYyBlbnVtIFByZXNldCB7CiAgICBXSElURSgi0JHQtdC70YvQuSDRiNGD0LwiLCAi4peMIiwgItCg0L7QstC90YvQuSDRiNC40YDQvtC60LjQuSDRiNGD0LwiKSwKICAgIFBJTksoItCg0L7Qt9C+0LLRi9C5INGI0YPQvCIsICLil40iLCAi0JzRj9Cz0LrQuNC5LCDQv9GA0LjRj9GC0L3Ri9C5INGB0LvRg9GF0YMiKSwKICAgIEJST1dOKCLQmtC+0YDQuNGH0L3QtdCy0YvQuSDRiNGD0LwiLCAi4pePIiwgItCT0LvRg9Cx0L7QutC40Lkg0L3QuNC30LrQuNC5INCz0YPQuyIpLAogICAgUkFJTigi0JTQvtC20LTRjCIsICLimIIiLCAi0JrQsNC/0LvQuCDQt9CwINC+0LrQvdC+0LwiKSwKICAgIEZBTigi0JLQtdC90YLQuNC70Y/RgtC+0YAiLCAi4pyzIiwgItCg0L7QstC90YvQuSDRiNGD0Lwg0LvQvtC/0LDRgdGC0LXQuSIpLAogICAgT0NFQU4oItCe0LrQtdCw0L0iLCAi4omIIiwgItCS0L7Qu9C90Ysg0L3QsCDQsdC10YDQtdCz0YMiKTsKCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHRpdGxlOwogICAgcHVibGljIGZpbmFsIFN0cmluZyBnbHlwaDsKICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgZGVzY3JpcHRpb247CgogICAgUHJlc2V0KFN0cmluZyB0aXRsZSwgU3RyaW5nIGdseXBoLCBTdHJpbmcgZGVzY3JpcHRpb24pIHsKICAgICAgICB0aGlzLnRpdGxlID0gdGl0bGU7CiAgICAgICAgdGhpcy5nbHlwaCA9IGdseXBoOwogICAgICAgIHRoaXMuZGVzY3JpcHRpb24gPSBkZXNjcmlwdGlvbjsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFByZXNldCBmcm9tTmFtZShTdHJpbmcgbmFtZSkgewogICAgICAgIGlmIChuYW1lICE9IG51bGwpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHJldHVybiB2YWx1ZU9mKG5hbWUpOwogICAgICAgICAgICB9IGNhdGNoIChJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24gaWdub3JlZCkgewogICAgICAgICAgICAgICAgLy8gZmFsbCB0aHJvdWdoIHRvIGRlZmF1bHQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUElOSzsKICAgIH0KfQo=
+package com.kochetov228.sleepnoise;
+
+/** Built-in sleep sounds. All of them are synthesized in real time. */
+public enum Preset {
+    WHITE("Белый шум", "◌", "Ровный широкий шум"),
+    PINK("Розовый шум", "◍", "Мягкий, приятный слуху"),
+    BROWN("Коричневый шум", "●", "Глубокий низкий гул"),
+    RAIN("Дождь", "☂", "Капли за окном"),
+    FAN("Вентилятор", "✳", "Ровный шум лопастей"),
+    OCEAN("Океан", "≈", "Волны на берегу");
+
+    public final String title;
+    public final String glyph;
+    public final String description;
+
+    Preset(String title, String glyph, String description) {
+        this.title = title;
+        this.glyph = glyph;
+        this.description = description;
+    }
+
+    public static Preset fromName(String name) {
+        if (name != null) {
+            try {
+                return valueOf(name);
+            } catch (IllegalArgumentException ignored) {
+                // fall through to default
+            }
+        }
+        return PINK;
+    }
+}

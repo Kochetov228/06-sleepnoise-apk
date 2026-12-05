@@ -1,1 +1,216 @@
-cGFja2FnZSBjb20ua29jaGV0b3YyMjguc2xlZXBub2lzZTsKCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb247CmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsOwppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uTWFuYWdlcjsKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlNlcnZpY2VJbmZvOwppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0F0dHJpYnV0ZXM7CmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvRm9jdXNSZXF1ZXN0OwppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb01hbmFnZXI7CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwppbXBvcnQgYW5kcm9pZC5vcy5JQmluZGVyOwppbXBvcnQgYW5kcm9pZC5vcy5Qb3dlck1hbmFnZXI7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdDsKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0OwoKLyoqIEZvcmVncm91bmQgc2VydmljZSB0aGF0IGtlZXBzIHRoZSBzeW50aGVzaXplZCBub2lzZSBhbGl2ZSB3aXRoIHRoZSBzY3JlZW4gb2ZmLiAqLwpwdWJsaWMgY2xhc3MgTm9pc2VTZXJ2aWNlIGV4dGVuZHMgU2VydmljZSB7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBBQ1RJT05fU1RBUlQgPSAiY29tLmtvY2hldG92MjI4LnNsZWVwbm9pc2UuU1RBUlQiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQUNUSU9OX1VQREFURSA9ICJjb20ua29jaGV0b3YyMjguc2xlZXBub2lzZS5VUERBVEUiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQUNUSU9OX1BBVVNFID0gImNvbS5rb2NoZXRvdjIyOC5zbGVlcG5vaXNlLlBBVVNFIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEFDVElPTl9TVE9QID0gImNvbS5rb2NoZXRvdjIyOC5zbGVlcG5vaXNlLlNUT1AiOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBDSEFOTkVMX0lEID0gInNsZWVwX25vaXNlX3BsYXliYWNrIjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBOT1RJRklDQVRJT05fSUQgPSAxMTsKCiAgICBwcml2YXRlIE5vaXNlRW5naW5lIGVuZ2luZTsKICAgIHByaXZhdGUgUG93ZXJNYW5hZ2VyLldha2VMb2NrIHdha2VMb2NrOwogICAgcHJpdmF0ZSBBdWRpb01hbmFnZXIgYXVkaW9NYW5hZ2VyOwogICAgcHJpdmF0ZSBBdWRpb0ZvY3VzUmVxdWVzdCBmb2N1c1JlcXVlc3Q7CiAgICBwcml2YXRlIEF1ZGlvTWFuYWdlci5PbkF1ZGlvRm9jdXNDaGFuZ2VMaXN0ZW5lciBmb2N1c0xpc3RlbmVyOwoKICAgIHByaXZhdGUgZmluYWwgTm9pc2VFbmdpbmUuTGlzdGVuZXIgZW5naW5lTGlzdGVuZXIgPSB0aGlzOjpzeW5jU3RhdGU7CgogICAgcHVibGljIHN0YXRpYyB2b2lkIHN0YXJ0KENvbnRleHQgY29udGV4dCkgewogICAgICAgIENvbnRleHRDb21wYXQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZShjb250ZXh0LAogICAgICAgICAgICAgICAgbmV3IEludGVudChjb250ZXh0LCBOb2lzZVNlcnZpY2UuY2xhc3MpLnNldEFjdGlvbihBQ1RJT05fU1RBUlQpKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgdXBkYXRlKENvbnRleHQgY29udGV4dCkgewogICAgICAgIGNvbnRleHQuc3RhcnRTZXJ2aWNlKG5ldyBJbnRlbnQoY29udGV4dCwgTm9pc2VTZXJ2aWNlLmNsYXNzKS5zZXRBY3Rpb24oQUNUSU9OX1VQREFURSkpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzdG9wKENvbnRleHQgY29udGV4dCkgewogICAgICAgIGNvbnRleHQuc3RvcFNlcnZpY2UobmV3IEludGVudChjb250ZXh0LCBOb2lzZVNlcnZpY2UuY2xhc3MpKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCk7CiAgICAgICAgZW5naW5lID0gTm9pc2VFbmdpbmUuZ2V0KHRoaXMpOwogICAgICAgIGVuZ2luZS5hZGRMaXN0ZW5lcihlbmdpbmVMaXN0ZW5lcik7CiAgICAgICAgYXVkaW9NYW5hZ2VyID0gKEF1ZGlvTWFuYWdlcikgZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkFVRElPX1NFUlZJQ0UpOwoKICAgICAgICBmb2N1c0xpc3RlbmVyID0gY2hhbmdlIC0+IHsKICAgICAgICAgICAgaWYgKGNoYW5nZSA9PSBBdWRpb01hbmFnZXIuQVVESU9GT0NVU19MT1NTCiAgICAgICAgICAgICAgICAgICAgfHwgY2hhbmdlID09IEF1ZGlvTWFuYWdlci5BVURJT0ZPQ1VTX0xPU1NfVFJBTlNJRU5UKSB7CiAgICAgICAgICAgICAgICBpZiAoZW5naW5lLmlzUGxheWluZygpKSBlbmdpbmUucGF1c2UoKTsKICAgICAgICAgICAgfQogICAgICAgIH07CgogICAgICAgIFBvd2VyTWFuYWdlciBwb3dlciA9IChQb3dlck1hbmFnZXIpIGdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5QT1dFUl9TRVJWSUNFKTsKICAgICAgICB3YWtlTG9jayA9IHBvd2VyLm5ld1dha2VMb2NrKFBvd2VyTWFuYWdlci5QQVJUSUFMX1dBS0VfTE9DSywgInNsZWVwbm9pc2U6YXVkaW8iKTsKICAgICAgICB3YWtlTG9jay5zZXRSZWZlcmVuY2VDb3VudGVkKGZhbHNlKTsKCiAgICAgICAgY3JlYXRlQ2hhbm5lbCgpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGludCBvblN0YXJ0Q29tbWFuZChJbnRlbnQgaW50ZW50LCBpbnQgZmxhZ3MsIGludCBzdGFydElkKSB7CiAgICAgICAgU3RyaW5nIGFjdGlvbiA9IGludGVudCAhPSBudWxsID8gaW50ZW50LmdldEFjdGlvbigpIDogQUNUSU9OX1NUQVJUOwoKICAgICAgICBpZiAoQUNUSU9OX1NUQVJULmVxdWFscyhhY3Rpb24pKSB7CiAgICAgICAgICAgIGVuZ2luZS5wbGF5KCk7CiAgICAgICAgICAgIGdvRm9yZWdyb3VuZCgpOwogICAgICAgIH0gZWxzZSBpZiAoQUNUSU9OX1VQREFURS5lcXVhbHMoYWN0aW9uKSkgewogICAgICAgICAgICBpZiAoZW5naW5lLmlzUGxheWluZygpKSB7CiAgICAgICAgICAgICAgICBnb0ZvcmVncm91bmQoKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHN0b3BTZWxmKCk7CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgaWYgKEFDVElPTl9QQVVTRS5lcXVhbHMoYWN0aW9uKSkgewogICAgICAgICAgICBlbmdpbmUucGF1c2UoKTsKICAgICAgICAgICAgc3RvcFNlbGYoKTsKICAgICAgICB9IGVsc2UgaWYgKEFDVElPTl9TVE9QLmVxdWFscyhhY3Rpb24pKSB7CiAgICAgICAgICAgIGVuZ2luZS5wYXVzZSgpOwogICAgICAgICAgICBzdG9wU2VsZigpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN0b3BTZWxmKCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBTVEFSVF9OT1RfU1RJQ0tZOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzeW5jU3RhdGUoKSB7CiAgICAgICAgaWYgKGVuZ2luZSAhPSBudWxsICYmIGVuZ2luZS5pc1BsYXlpbmcoKSkgewogICAgICAgICAgICBnb0ZvcmVncm91bmQoKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdG9wU2VsZigpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZvaWQgZ29Gb3JlZ3JvdW5kKCkgewogICAgICAgIGFjcXVpcmVXYWtlTG9jaygpOwogICAgICAgIHJlcXVlc3RGb2N1cygpOwogICAgICAgIE5vdGlmaWNhdGlvbiBub3RpZmljYXRpb24gPSBidWlsZE5vdGlmaWNhdGlvbigpOwogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5RKSB7CiAgICAgICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChOT1RJRklDQVRJT05fSUQsIG5vdGlmaWNhdGlvbiwKICAgICAgICAgICAgICAgICAgICBTZXJ2aWNlSW5mby5GT1JFR1JPVU5EX1NFUlZJQ0VfVFlQRV9NRURJQV9QTEFZQkFDSyk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kKE5PVElGSUNBVElPTl9JRCwgbm90aWZpY2F0aW9uKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGFjcXVpcmVXYWtlTG9jaygpIHsKICAgICAgICBpZiAod2FrZUxvY2sgIT0gbnVsbCAmJiAhd2FrZUxvY2suaXNIZWxkKCkpIHsKICAgICAgICAgICAgd2FrZUxvY2suYWNxdWlyZSg4TCAqIDYwTCAqIDYwTCAqIDEwMDBMKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJlcXVlc3RGb2N1cygpIHsKICAgICAgICBpZiAoYXVkaW9NYW5hZ2VyID09IG51bGwgfHwgZm9jdXNSZXF1ZXN0ICE9IG51bGwpIHJldHVybjsKICAgICAgICBBdWRpb0F0dHJpYnV0ZXMgYXR0cmlidXRlcyA9IG5ldyBBdWRpb0F0dHJpYnV0ZXMuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAuc2V0VXNhZ2UoQXVkaW9BdHRyaWJ1dGVzLlVTQUdFX01FRElBKQogICAgICAgICAgICAgICAgLnNldENvbnRlbnRUeXBlKEF1ZGlvQXR0cmlidXRlcy5DT05URU5UX1RZUEVfTVVTSUMpCiAgICAgICAgICAgICAgICAuYnVpbGQoKTsKICAgICAgICBmb2N1c1JlcXVlc3QgPSBuZXcgQXVkaW9Gb2N1c1JlcXVlc3QuQnVpbGRlcihBdWRpb01hbmFnZXIuQVVESU9GT0NVU19HQUlOKQogICAgICAgICAgICAgICAgLnNldEF1ZGlvQXR0cmlidXRlcyhhdHRyaWJ1dGVzKQogICAgICAgICAgICAgICAgLnNldFdpbGxQYXVzZVdoZW5EdWNrZWQoZmFsc2UpCiAgICAgICAgICAgICAgICAuc2V0T25BdWRpb0ZvY3VzQ2hhbmdlTGlzdGVuZXIoZm9jdXNMaXN0ZW5lcikKICAgICAgICAgICAgICAgIC5idWlsZCgpOwogICAgICAgIGF1ZGlvTWFuYWdlci5yZXF1ZXN0QXVkaW9Gb2N1cyhmb2N1c1JlcXVlc3QpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBhYmFuZG9uRm9jdXMoKSB7CiAgICAgICAgaWYgKGF1ZGlvTWFuYWdlciAhPSBudWxsICYmIGZvY3VzUmVxdWVzdCAhPSBudWxsKSB7CiAgICAgICAgICAgIGF1ZGlvTWFuYWdlci5hYmFuZG9uQXVkaW9Gb2N1c1JlcXVlc3QoZm9jdXNSZXF1ZXN0KTsKICAgICAgICAgICAgZm9jdXNSZXF1ZXN0ID0gbnVsbDsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGNyZWF0ZUNoYW5uZWwoKSB7CiAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlciBtYW5hZ2VyID0KICAgICAgICAgICAgICAgIChOb3RpZmljYXRpb25NYW5hZ2VyKSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuTk9USUZJQ0FUSU9OX1NFUlZJQ0UpOwogICAgICAgIGlmIChtYW5hZ2VyID09IG51bGwpIHJldHVybjsKICAgICAgICBOb3RpZmljYXRpb25DaGFubmVsIGNoYW5uZWwgPSBuZXcgTm90aWZpY2F0aW9uQ2hhbm5lbCgKICAgICAgICAgICAgICAgIENIQU5ORUxfSUQsICLQl9Cy0YPQuiDQtNC70Y8g0YHQvdCwIiwgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0xPVyk7CiAgICAgICAgY2hhbm5lbC5zZXREZXNjcmlwdGlvbigi0KPQv9GA0LDQstC70LXQvdC40LUg0YTQvtC90L7QstGL0Lwg0YjRg9C80L7QvCDQuCDRgtCw0LnQvNC10YDQvtC8Iik7CiAgICAgICAgY2hhbm5lbC5zZXRTb3VuZChudWxsLCBudWxsKTsKICAgICAgICBjaGFubmVsLmVuYWJsZVZpYnJhdGlvbihmYWxzZSk7CiAgICAgICAgY2hhbm5lbC5zZXRTaG93QmFkZ2UoZmFsc2UpOwogICAgICAgIGNoYW5uZWwuc2V0TG9ja3NjcmVlblZpc2liaWxpdHkoTm90aWZpY2F0aW9uLlZJU0lCSUxJVFlfUFVCTElDKTsKICAgICAgICBtYW5hZ2VyLmNyZWF0ZU5vdGlmaWNhdGlvbkNoYW5uZWwoY2hhbm5lbCk7CiAgICB9CgogICAgcHJpdmF0ZSBOb3RpZmljYXRpb24gYnVpbGROb3RpZmljYXRpb24oKSB7CiAgICAgICAgUGVuZGluZ0ludGVudCBvcGVuID0gUGVuZGluZ0ludGVudC5nZXRBY3Rpdml0eSh0aGlzLCAwLAogICAgICAgICAgICAgICAgbmV3IEludGVudCh0aGlzLCBNYWluQWN0aXZpdHkuY2xhc3MpCiAgICAgICAgICAgICAgICAgICAgICAgIC5zZXRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9TSU5HTEVfVE9QIHwgSW50ZW50LkZMQUdfQUNUSVZJVFlfQ0xFQVJfVE9QKSwKICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCB8IFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUpOwogICAgICAgIFBlbmRpbmdJbnRlbnQgcGF1c2UgPSBQZW5kaW5nSW50ZW50LmdldFNlcnZpY2UodGhpcywgMSwKICAgICAgICAgICAgICAgIG5ldyBJbnRlbnQodGhpcywgTm9pc2VTZXJ2aWNlLmNsYXNzKS5zZXRBY3Rpb24oQUNUSU9OX1BBVVNFKSwKICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCB8IFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUpOwogICAgICAgIFBlbmRpbmdJbnRlbnQgc3RvcCA9IFBlbmRpbmdJbnRlbnQuZ2V0U2VydmljZSh0aGlzLCAyLAogICAgICAgICAgICAgICAgbmV3IEludGVudCh0aGlzLCBOb2lzZVNlcnZpY2UuY2xhc3MpLnNldEFjdGlvbihBQ1RJT05fU1RPUCksCiAgICAgICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgfCBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFKTsKCiAgICAgICAgU3RyaW5nIHRleHQgPSBlbmdpbmUuZ2V0UHJlc2V0KCkudGl0bGU7CiAgICAgICAgaW50IGxlZnQgPSBlbmdpbmUuZ2V0VGltZXJTZWNvbmRzTGVmdCgpOwogICAgICAgIGlmIChsZWZ0ID4gMCkgewogICAgICAgICAgICB0ZXh0ICs9IGxlZnQgPj0gNjAKICAgICAgICAgICAgICAgICAgICA/ICIgwrcg0YLQsNC50LzQtdGAICIgKyAobGVmdCAvIDYwKSArICIg0LzQuNC9IgogICAgICAgICAgICAgICAgICAgIDogIiDCtyDRgtCw0LnQvNC10YAgIiArIGxlZnQgKyAiINGBIjsKICAgICAgICB9CgogICAgICAgIHJldHVybiBuZXcgTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIodGhpcywgQ0hBTk5FTF9JRCkKICAgICAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19zdGF0X25vaXNlKQogICAgICAgICAgICAgICAgLnNldENvbnRlbnRUaXRsZSgi0KjRg9C8INC00LvRjyDRgdC90LAiKQogICAgICAgICAgICAgICAgLnNldENvbnRlbnRUZXh0KHRleHQpCiAgICAgICAgICAgICAgICAuc2V0Q29sb3IoQ29udGV4dENvbXBhdC5nZXRDb2xvcih0aGlzLCBSLmNvbG9yLmFjY2VudCkpCiAgICAgICAgICAgICAgICAuc2V0Q29udGVudEludGVudChvcGVuKQogICAgICAgICAgICAgICAgLnNldE9uZ29pbmcodHJ1ZSkKICAgICAgICAgICAgICAgIC5zZXRPbmx5QWxlcnRPbmNlKHRydWUpCiAgICAgICAgICAgICAgICAuc2V0U2hvd1doZW4oZmFsc2UpCiAgICAgICAgICAgICAgICAuc2V0Q2F0ZWdvcnkoTm90aWZpY2F0aW9uQ29tcGF0LkNBVEVHT1JZX1RSQU5TUE9SVCkKICAgICAgICAgICAgICAgIC5zZXRQcmlvcml0eShOb3RpZmljYXRpb25Db21wYXQuUFJJT1JJVFlfTE9XKQogICAgICAgICAgICAgICAgLnNldFZpc2liaWxpdHkoTm90aWZpY2F0aW9uQ29tcGF0LlZJU0lCSUxJVFlfUFVCTElDKQogICAgICAgICAgICAgICAgLmFkZEFjdGlvbigwLCAi0J/QsNGD0LfQsCIsIHBhdXNlKQogICAgICAgICAgICAgICAgLmFkZEFjdGlvbigwLCAi0KHRgtC+0L8iLCBzdG9wKQogICAgICAgICAgICAgICAgLmJ1aWxkKCk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBvbkRlc3Ryb3koKSB7CiAgICAgICAgaWYgKGVuZ2luZSAhPSBudWxsKSB7CiAgICAgICAgICAgIGVuZ2luZS5yZW1vdmVMaXN0ZW5lcihlbmdpbmVMaXN0ZW5lcik7CiAgICAgICAgICAgIGlmIChlbmdpbmUuaXNQbGF5aW5nKCkpIGVuZ2luZS5wYXVzZSgpOwogICAgICAgIH0KICAgICAgICBpZiAod2FrZUxvY2sgIT0gbnVsbCAmJiB3YWtlTG9jay5pc0hlbGQoKSkgewogICAgICAgICAgICB3YWtlTG9jay5yZWxlYXNlKCk7CiAgICAgICAgfQogICAgICAgIGFiYW5kb25Gb2N1cygpOwogICAgICAgIHN0b3BGb3JlZ3JvdW5kKFNUT1BfRk9SRUdST1VORF9SRU1PVkUpOwogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpOwogICAgfQoKICAgIEBOdWxsYWJsZQogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgSUJpbmRlciBvbkJpbmQoSW50ZW50IGludGVudCkgewogICAgICAgIHJldHVybiBudWxsOwogICAgfQp9Cg==
+package com.kochetov228.sleepnoise;
+
+import android.app.Notification;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.app.PendingIntent;
+import android.app.Service;
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.ServiceInfo;
+import android.media.AudioAttributes;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
+import android.os.Build;
+import android.os.IBinder;
+import android.os.PowerManager;
+
+import androidx.annotation.Nullable;
+import androidx.core.app.NotificationCompat;
+import androidx.core.content.ContextCompat;
+
+/** Foreground service that keeps the synthesized noise alive with the screen off. */
+public class NoiseService extends Service {
+    public static final String ACTION_START = "com.kochetov228.sleepnoise.START";
+    public static final String ACTION_UPDATE = "com.kochetov228.sleepnoise.UPDATE";
+    public static final String ACTION_PAUSE = "com.kochetov228.sleepnoise.PAUSE";
+    public static final String ACTION_STOP = "com.kochetov228.sleepnoise.STOP";
+
+    private static final String CHANNEL_ID = "sleep_noise_playback";
+    private static final int NOTIFICATION_ID = 11;
+
+    private NoiseEngine engine;
+    private PowerManager.WakeLock wakeLock;
+    private AudioManager audioManager;
+    private AudioFocusRequest focusRequest;
+    private AudioManager.OnAudioFocusChangeListener focusListener;
+
+    private final NoiseEngine.Listener engineListener = this::syncState;
+
+    public static void start(Context context) {
+        ContextCompat.startForegroundService(context,
+                new Intent(context, NoiseService.class).setAction(ACTION_START));
+    }
+
+    public static void update(Context context) {
+        context.startService(new Intent(context, NoiseService.class).setAction(ACTION_UPDATE));
+    }
+
+    public static void stop(Context context) {
+        context.stopService(new Intent(context, NoiseService.class));
+    }
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        engine = NoiseEngine.get(this);
+        engine.addListener(engineListener);
+        audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
+
+        focusListener = change -> {
+            if (change == AudioManager.AUDIOFOCUS_LOSS
+                    || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) {
+                if (engine.isPlaying()) engine.pause();
+            }
+        };
+
+        PowerManager power = (PowerManager) getSystemService(Context.POWER_SERVICE);
+        wakeLock = power.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "sleepnoise:audio");
+        wakeLock.setReferenceCounted(false);
+
+        createChannel();
+    }
+
+    @Override
+    public int onStartCommand(Intent intent, int flags, int startId) {
+        String action = intent != null ? intent.getAction() : ACTION_START;
+
+        if (ACTION_START.equals(action)) {
+            engine.play();
+            goForeground();
+        } else if (ACTION_UPDATE.equals(action)) {
+            if (engine.isPlaying()) {
+                goForeground();
+            } else {
+                stopSelf();
+            }
+        } else if (ACTION_PAUSE.equals(action)) {
+            engine.pause();
+            stopSelf();
+        } else if (ACTION_STOP.equals(action)) {
+            engine.pause();
+            stopSelf();
+        } else {
+            stopSelf();
+        }
+        return START_NOT_STICKY;
+    }
+
+    private void syncState() {
+        if (engine != null && engine.isPlaying()) {
+            goForeground();
+        } else {
+            stopSelf();
+        }
+    }
+
+    private void goForeground() {
+        acquireWakeLock();
+        requestFocus();
+        Notification notification = buildNotification();
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            startForeground(NOTIFICATION_ID, notification,
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK);
+        } else {
+            startForeground(NOTIFICATION_ID, notification);
+        }
+    }
+
+    private void acquireWakeLock() {
+        if (wakeLock != null && !wakeLock.isHeld()) {
+            wakeLock.acquire(8L * 60L * 60L * 1000L);
+        }
+    }
+
+    private void requestFocus() {
+        if (audioManager == null || focusRequest != null) return;
+        AudioAttributes attributes = new AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_MEDIA)
+                .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
+                .build();
+        focusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+                .setAudioAttributes(attributes)
+                .setWillPauseWhenDucked(false)
+                .setOnAudioFocusChangeListener(focusListener)
+                .build();
+        audioManager.requestAudioFocus(focusRequest);
+    }
+
+    private void abandonFocus() {
+        if (audioManager != null && focusRequest != null) {
+            audioManager.abandonAudioFocusRequest(focusRequest);
+            focusRequest = null;
+        }
+    }
+
+    private void createChannel() {
+        NotificationManager manager =
+                (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+        if (manager == null) return;
+        NotificationChannel channel = new NotificationChannel(
+                CHANNEL_ID, "Звук для сна", NotificationManager.IMPORTANCE_LOW);
+        channel.setDescription("Управление фоновым шумом и таймером");
+        channel.setSound(null, null);
+        channel.enableVibration(false);
+        channel.setShowBadge(false);
+        channel.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC);
+        manager.createNotificationChannel(channel);
+    }
+
+    private Notification buildNotification() {
+        PendingIntent open = PendingIntent.getActivity(this, 0,
+                new Intent(this, MainActivity.class)
+                        .setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        PendingIntent pause = PendingIntent.getService(this, 1,
+                new Intent(this, NoiseService.class).setAction(ACTION_PAUSE),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        PendingIntent stop = PendingIntent.getService(this, 2,
+                new Intent(this, NoiseService.class).setAction(ACTION_STOP),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+
+        String text = engine.getPreset().title;
+        int left = engine.getTimerSecondsLeft();
+        if (left > 0) {
+            text += left >= 60
+                    ? " · таймер " + (left / 60) + " мин"
+                    : " · таймер " + left + " с";
+        }
+
+        return new NotificationCompat.Builder(this, CHANNEL_ID)
+                .setSmallIcon(R.drawable.ic_stat_noise)
+                .setContentTitle("Шум для сна")
+                .setContentText(text)
+                .setColor(ContextCompat.getColor(this, R.color.accent))
+                .setContentIntent(open)
+                .setOngoing(true)
+                .setOnlyAlertOnce(true)
+                .setShowWhen(false)
+                .setCategory(NotificationCompat.CATEGORY_TRANSPORT)
+                .setPriority(NotificationCompat.PRIORITY_LOW)
+                .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+                .addAction(0, "Пауза", pause)
+                .addAction(0, "Стоп", stop)
+                .build();
+    }
+
+    @Override
+    public void onDestroy() {
+        if (engine != null) {
+            engine.removeListener(engineListener);
+            if (engine.isPlaying()) engine.pause();
+        }
+        if (wakeLock != null && wakeLock.isHeld()) {
+            wakeLock.release();
+        }
+        abandonFocus();
+        stopForeground(STOP_FOREGROUND_REMOVE);
+        super.onDestroy();
+    }
+
+    @Nullable
+    @Override
+    public IBinder onBind(Intent intent) {
+        return null;
+    }
+}

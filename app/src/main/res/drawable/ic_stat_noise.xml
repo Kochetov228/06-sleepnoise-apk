@@ -1,1 +1,9 @@
-PHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOndpZHRoPSIyNGRwIgogICAgYW5kcm9pZDpoZWlnaHQ9IjI0ZHAiCiAgICBhbmRyb2lkOnZpZXdwb3J0V2lkdGg9IjI0IgogICAgYW5kcm9pZDp2aWV3cG9ydEhlaWdodD0iMjQiPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iI0ZGRkZGRkZGIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik0zLDEwIGgyIHY0IGgtMiBaIE03LDYgaDIgdjEyIGgtMiBaIE0xMSwzIGgyIHYxOCBoLTIgWiBNMTUsNyBoMiB2MTAgaC0yIFogTTE5LDEwIGgyIHY0IGgtMiBaIiAvPgo8L3ZlY3Rvcj4K
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3,10 h2 v4 h-2 Z M7,6 h2 v12 h-2 Z M11,3 h2 v18 h-2 Z M15,7 h2 v10 h-2 Z M19,10 h2 v4 h-2 Z" />
+</vector>

@@ -1,1 +1,335 @@
-cGFja2FnZSBjb20ua29jaGV0b3YyMjguc2xlZXBub2lzZTsKCmltcG9ydCBhbmRyb2lkLk1hbmlmZXN0OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5Db2xvclN0YXRlTGlzdDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuVHlwZWZhY2U7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkdyYWRpZW50RHJhd2FibGU7CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXI7CmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcjsKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkdyaWRMYXlvdXQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZVZpZXc7CmltcG9ydCBhbmRyb2lkLndpZGdldC5MaW5lYXJMYXlvdXQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldzsKCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFwcENvbXBhdEFjdGl2aXR5OwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQ7CgppbXBvcnQgY29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLmJ1dHRvbi5NYXRlcmlhbEJ1dHRvbjsKaW1wb3J0IGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5jYXJkLk1hdGVyaWFsQ2FyZFZpZXc7CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuc2xpZGVyLlNsaWRlcjsKCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0OwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlOwoKcHVibGljIGNsYXNzIE1haW5BY3Rpdml0eSBleHRlbmRzIEFwcENvbXBhdEFjdGl2aXR5IHsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludFtdIFRJTUVSX09QVElPTlMgPSB7MCwgMTUsIDMwLCA2MCwgOTB9OwoKICAgIHByaXZhdGUgTm9pc2VFbmdpbmUgZW5naW5lOwogICAgcHJpdmF0ZSBBcHBQcmVmcyBwcmVmczsKCiAgICBwcml2YXRlIE1hdGVyaWFsQ2FyZFZpZXcgcGxheUNhcmQ7CiAgICBwcml2YXRlIEltYWdlVmlldyBwbGF5SWNvbjsKICAgIHByaXZhdGUgVGV4dFZpZXcgcGxheUxhYmVsOwogICAgcHJpdmF0ZSBUZXh0VmlldyBjdXJyZW50UHJlc2V0OwogICAgcHJpdmF0ZSBUZXh0VmlldyB0aW1lclN0YXR1czsKICAgIHByaXZhdGUgVGV4dFZpZXcgdm9sdW1lVmFsdWU7CiAgICBwcml2YXRlIFNsaWRlciB2b2x1bWVTbGlkZXI7CiAgICBwcml2YXRlIEdyaWRMYXlvdXQgcHJlc2V0R3JpZDsKICAgIHByaXZhdGUgTGluZWFyTGF5b3V0IHRpbWVyUm93OwoKICAgIHByaXZhdGUgZmluYWwgTGlzdDxQcmVzZXRDYXJkPiBwcmVzZXRDYXJkcyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgcHJpdmF0ZSBmaW5hbCBMaXN0PE1hdGVyaWFsQnV0dG9uPiB0aW1lckJ1dHRvbnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKCiAgICBwcml2YXRlIGZpbmFsIEhhbmRsZXIgdGlja2VyID0gbmV3IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSk7CiAgICBwcml2YXRlIGZpbmFsIFJ1bm5hYmxlIHRpY2tSdW5uYWJsZSA9IG5ldyBSdW5uYWJsZSgpIHsKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCBydW4oKSB7CiAgICAgICAgICAgIHVwZGF0ZVRpbWVyVGV4dCgpOwogICAgICAgICAgICBpZiAoZW5naW5lLmlzUGxheWluZygpKSB7CiAgICAgICAgICAgICAgICB0aWNrZXIucG9zdERlbGF5ZWQodGhpcywgMTAwMEwpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfTsKCiAgICBwcml2YXRlIGZpbmFsIE5vaXNlRW5naW5lLkxpc3RlbmVyIGVuZ2luZUxpc3RlbmVyID0gdGhpczo6cmVmcmVzaDsKCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uQ3JlYXRlKEJ1bmRsZSBzYXZlZEluc3RhbmNlU3RhdGUpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpOwogICAgICAgIGVuZ2luZSA9IE5vaXNlRW5naW5lLmdldCh0aGlzKTsKICAgICAgICBwcmVmcyA9IG5ldyBBcHBQcmVmcyh0aGlzKTsKCiAgICAgICAgc2V0Q29udGVudFZpZXcoUi5sYXlvdXQuYWN0aXZpdHlfbWFpbik7CgogICAgICAgIHBsYXlDYXJkID0gZmluZFZpZXdCeUlkKFIuaWQucGxheUNhcmQpOwogICAgICAgIHBsYXlJY29uID0gZmluZFZpZXdCeUlkKFIuaWQucGxheUljb24pOwogICAgICAgIHBsYXlMYWJlbCA9IGZpbmRWaWV3QnlJZChSLmlkLnBsYXlMYWJlbCk7CiAgICAgICAgY3VycmVudFByZXNldCA9IGZpbmRWaWV3QnlJZChSLmlkLmN1cnJlbnRQcmVzZXQpOwogICAgICAgIHRpbWVyU3RhdHVzID0gZmluZFZpZXdCeUlkKFIuaWQudGltZXJTdGF0dXMpOwogICAgICAgIHZvbHVtZVZhbHVlID0gZmluZFZpZXdCeUlkKFIuaWQudm9sdW1lVmFsdWUpOwogICAgICAgIHZvbHVtZVNsaWRlciA9IGZpbmRWaWV3QnlJZChSLmlkLnZvbHVtZVNsaWRlcik7CiAgICAgICAgcHJlc2V0R3JpZCA9IGZpbmRWaWV3QnlJZChSLmlkLnByZXNldEdyaWQpOwogICAgICAgIHRpbWVyUm93ID0gZmluZFZpZXdCeUlkKFIuaWQudGltZXJSb3cpOwoKICAgICAgICBidWlsZFByZXNldENhcmRzKCk7CiAgICAgICAgYnVpbGRUaW1lckJ1dHRvbnMoKTsKCiAgICAgICAgZW5naW5lLnNldFByZXNldChwcmVmcy5nZXRQcmVzZXQoKSk7CiAgICAgICAgZW5naW5lLnNldFZvbHVtZShwcmVmcy5nZXRWb2x1bWUoKSAvIDEwMGYpOwogICAgICAgIGVuZ2luZS5zZXRUaW1lck1pbnV0ZXMocHJlZnMuZ2V0VGltZXJNaW51dGVzKCkpOwoKICAgICAgICB2b2x1bWVTbGlkZXIuc2V0VmFsdWUocHJlZnMuZ2V0Vm9sdW1lKCkpOwogICAgICAgIHZvbHVtZVZhbHVlLnNldFRleHQoU3RyaW5nLmZvcm1hdChMb2NhbGUuVVMsICIlZCUlIiwgcHJlZnMuZ2V0Vm9sdW1lKCkpKTsKICAgICAgICB2b2x1bWVTbGlkZXIuYWRkT25DaGFuZ2VMaXN0ZW5lcigoc2xpZGVyLCB2YWx1ZSwgZnJvbVVzZXIpIC0+IHsKICAgICAgICAgICAgaW50IHBlcmNlbnQgPSBNYXRoLnJvdW5kKHZhbHVlKTsKICAgICAgICAgICAgZW5naW5lLnNldFZvbHVtZShwZXJjZW50IC8gMTAwZik7CiAgICAgICAgICAgIHByZWZzLnNldFZvbHVtZShwZXJjZW50KTsKICAgICAgICAgICAgdm9sdW1lVmFsdWUuc2V0VGV4dChTdHJpbmcuZm9ybWF0KExvY2FsZS5VUywgIiVkJSUiLCBwZXJjZW50KSk7CiAgICAgICAgfSk7CgogICAgICAgIHBsYXlDYXJkLnNldE9uQ2xpY2tMaXN0ZW5lcih2IC0+IHRvZ2dsZVBsYXliYWNrKCkpOwoKICAgICAgICByZXF1ZXN0Tm90aWZpY2F0aW9uUGVybWlzc2lvbigpOwogICAgICAgIHJlZnJlc2goKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCk7CiAgICAgICAgZW5naW5lLmFkZExpc3RlbmVyKGVuZ2luZUxpc3RlbmVyKTsKICAgICAgICByZWZyZXNoKCk7CiAgICAgICAgc3RhcnRUaWNrZXIoKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uUGF1c2UoKSB7CiAgICAgICAgZW5naW5lLnJlbW92ZUxpc3RlbmVyKGVuZ2luZUxpc3RlbmVyKTsKICAgICAgICB0aWNrZXIucmVtb3ZlQ2FsbGJhY2tzKHRpY2tSdW5uYWJsZSk7CiAgICAgICAgc3VwZXIub25QYXVzZSgpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCB0b2dnbGVQbGF5YmFjaygpIHsKICAgICAgICBpZiAoZW5naW5lLmlzUGxheWluZygpKSB7CiAgICAgICAgICAgIGVuZ2luZS5wYXVzZSgpOwogICAgICAgICAgICBOb2lzZVNlcnZpY2Uuc3RvcCh0aGlzKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBlbmdpbmUucGxheSgpOwogICAgICAgICAgICBOb2lzZVNlcnZpY2Uuc3RhcnQodGhpcyk7CiAgICAgICAgfQogICAgICAgIHN0YXJ0VGlja2VyKCk7CiAgICAgICAgcmVmcmVzaCgpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZWxlY3RQcmVzZXQoUHJlc2V0IHByZXNldCkgewogICAgICAgIGVuZ2luZS5zZXRQcmVzZXQocHJlc2V0KTsKICAgICAgICBwcmVmcy5zZXRQcmVzZXQocHJlc2V0KTsKICAgICAgICBpZiAoIWVuZ2luZS5pc1BsYXlpbmcoKSkgewogICAgICAgICAgICBlbmdpbmUucGxheSgpOwogICAgICAgICAgICBOb2lzZVNlcnZpY2Uuc3RhcnQodGhpcyk7CiAgICAgICAgfQogICAgICAgIHN0YXJ0VGlja2VyKCk7CiAgICAgICAgcmVmcmVzaCgpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzZWxlY3RUaW1lcihpbnQgbWludXRlcykgewogICAgICAgIGVuZ2luZS5zZXRUaW1lck1pbnV0ZXMobWludXRlcyk7CiAgICAgICAgcHJlZnMuc2V0VGltZXJNaW51dGVzKG1pbnV0ZXMpOwogICAgICAgIGlmIChlbmdpbmUuaXNQbGF5aW5nKCkpIHsKICAgICAgICAgICAgTm9pc2VTZXJ2aWNlLnVwZGF0ZSh0aGlzKTsKICAgICAgICB9CiAgICAgICAgcmVmcmVzaCgpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBzdGFydFRpY2tlcigpIHsKICAgICAgICB0aWNrZXIucmVtb3ZlQ2FsbGJhY2tzKHRpY2tSdW5uYWJsZSk7CiAgICAgICAgaWYgKGVuZ2luZS5pc1BsYXlpbmcoKSkgewogICAgICAgICAgICB0aWNrZXIucG9zdCh0aWNrUnVubmFibGUpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZvaWQgcmVmcmVzaCgpIHsKICAgICAgICBpZiAoZW5naW5lID09IG51bGwpIHJldHVybjsKICAgICAgICBib29sZWFuIHBsYXlpbmcgPSBlbmdpbmUuaXNQbGF5aW5nKCk7CgogICAgICAgIHBsYXlJY29uLnNldEltYWdlUmVzb3VyY2UocGxheWluZyA/IFIuZHJhd2FibGUuaWNfcGF1c2UgOiBSLmRyYXdhYmxlLmljX3BsYXkpOwogICAgICAgIHBsYXlMYWJlbC5zZXRUZXh0KHBsYXlpbmcgPyAi0J/QsNGD0LfQsCIgOiAi0JLQutC70Y7Rh9C40YLRjCIpOwogICAgICAgIGN1cnJlbnRQcmVzZXQuc2V0VGV4dChlbmdpbmUuZ2V0UHJlc2V0KCkudGl0bGUpOwoKICAgICAgICBmb3IgKFByZXNldENhcmQgaXRlbSA6IHByZXNldENhcmRzKSB7CiAgICAgICAgICAgIGJvb2xlYW4gc2VsZWN0ZWQgPSBpdGVtLnByZXNldCA9PSBlbmdpbmUuZ2V0UHJlc2V0KCk7CiAgICAgICAgICAgIGl0ZW0uY2FyZC5zZXRTdHJva2VXaWR0aChkcChzZWxlY3RlZCA/IDIgOiAxKSk7CiAgICAgICAgICAgIGl0ZW0uY2FyZC5zZXRTdHJva2VDb2xvcihjb2xvcihzZWxlY3RlZCA/IFIuY29sb3IuYWNjZW50IDogUi5jb2xvci5zdHJva2UpKTsKICAgICAgICAgICAgaXRlbS5jYXJkLnNldENhcmRCYWNrZ3JvdW5kQ29sb3IoY29sb3Ioc2VsZWN0ZWQgPyBSLmNvbG9yLnN1cmZhY2VfaGlnaCA6IFIuY29sb3Iuc3VyZmFjZSkpOwoKICAgICAgICAgICAgR3JhZGllbnREcmF3YWJsZSBiYWRnZSA9IG5ldyBHcmFkaWVudERyYXdhYmxlKCk7CiAgICAgICAgICAgIGJhZGdlLnNldFNoYXBlKEdyYWRpZW50RHJhd2FibGUuT1ZBTCk7CiAgICAgICAgICAgIGJhZGdlLnNldENvbG9yKGNvbG9yKHNlbGVjdGVkID8gUi5jb2xvci5hY2NlbnQgOiBSLmNvbG9yLnN1cmZhY2VfYmFkZ2UpKTsKICAgICAgICAgICAgaXRlbS5iYWRnZS5zZXRCYWNrZ3JvdW5kKGJhZGdlKTsKICAgICAgICAgICAgaXRlbS5iYWRnZS5zZXRUZXh0Q29sb3IoY29sb3Ioc2VsZWN0ZWQgPyBSLmNvbG9yLmJnIDogUi5jb2xvci5hY2NlbnQpKTsKICAgICAgICAgICAgaXRlbS5uYW1lLnNldFRleHRDb2xvcihjb2xvcihzZWxlY3RlZCA/IFIuY29sb3IuYWNjZW50IDogUi5jb2xvci50ZXh0KSk7CiAgICAgICAgfQoKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHRpbWVyQnV0dG9ucy5zaXplKCk7IGkrKykgewogICAgICAgICAgICBNYXRlcmlhbEJ1dHRvbiBidXR0b24gPSB0aW1lckJ1dHRvbnMuZ2V0KGkpOwogICAgICAgICAgICBib29sZWFuIHNlbGVjdGVkID0gVElNRVJfT1BUSU9OU1tpXSA9PSBlbmdpbmUuZ2V0VGltZXJNaW51dGVzKCk7CiAgICAgICAgICAgIGlmIChzZWxlY3RlZCkgewogICAgICAgICAgICAgICAgYnV0dG9uLnNldEJhY2tncm91bmRUaW50TGlzdChDb2xvclN0YXRlTGlzdC52YWx1ZU9mKGNvbG9yKFIuY29sb3IuYWNjZW50KSkpOwogICAgICAgICAgICAgICAgYnV0dG9uLnNldFRleHRDb2xvcihjb2xvcihSLmNvbG9yLmJnKSk7CiAgICAgICAgICAgICAgICBidXR0b24uc2V0U3Ryb2tlV2lkdGgoMCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBidXR0b24uc2V0QmFja2dyb3VuZFRpbnRMaXN0KENvbG9yU3RhdGVMaXN0LnZhbHVlT2YoYW5kcm9pZC5ncmFwaGljcy5Db2xvci5UUkFOU1BBUkVOVCkpOwogICAgICAgICAgICAgICAgYnV0dG9uLnNldFRleHRDb2xvcihjb2xvcihSLmNvbG9yLnRleHQpKTsKICAgICAgICAgICAgICAgIGJ1dHRvbi5zZXRTdHJva2VDb2xvcihDb2xvclN0YXRlTGlzdC52YWx1ZU9mKGNvbG9yKFIuY29sb3Iuc3Ryb2tlKSkpOwogICAgICAgICAgICAgICAgYnV0dG9uLnNldFN0cm9rZVdpZHRoKGRwKDEpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgdXBkYXRlVGltZXJUZXh0KCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHVwZGF0ZVRpbWVyVGV4dCgpIHsKICAgICAgICBpbnQgbGVmdCA9IGVuZ2luZS5nZXRUaW1lclNlY29uZHNMZWZ0KCk7CiAgICAgICAgaW50IG1pbnV0ZXMgPSBlbmdpbmUuZ2V0VGltZXJNaW51dGVzKCk7CgogICAgICAgIGlmIChlbmdpbmUuaXNQbGF5aW5nKCkgJiYgbGVmdCA+PSAwKSB7CiAgICAgICAgICAgIGlmIChsZWZ0IDw9IDI1KSB7CiAgICAgICAgICAgICAgICB0aW1lclN0YXR1cy5zZXRUZXh0KCLQn9C70LDQstC90L7QtSDQt9Cw0YLRg9GF0LDQvdC40LUgwrcgIiArIGZvcm1hdChsZWZ0KSk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0aW1lclN0YXR1cy5zZXRUZXh0KCLQntGB0YLQsNC70L7RgdGMICIgKyBmb3JtYXQobGVmdCkgKyAiIMK3INC/0LvQsNCy0L3QvtC1INC30LDRgtGD0YXQsNC90LjQtSIpOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIChtaW51dGVzID4gMCkgewogICAgICAgICAgICB0aW1lclN0YXR1cy5zZXRUZXh0KCLQotCw0LnQvNC10YAg0YHQvdCwOiAiICsgbWludXRlcyArICIg0LzQuNC9Iik7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGltZXJTdGF0dXMuc2V0VGV4dCgi0KLQsNC50LzQtdGAINCy0YvQutC70Y7Rh9C10L0iKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIGZvcm1hdChpbnQgc2Vjb25kcykgewogICAgICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KExvY2FsZS5VUywgIiVkOiUwMmQiLCBzZWNvbmRzIC8gNjAsIHNlY29uZHMgJSA2MCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGJ1aWxkUHJlc2V0Q2FyZHMoKSB7CiAgICAgICAgcHJlc2V0R3JpZC5yZW1vdmVBbGxWaWV3cygpOwogICAgICAgIHByZXNldENhcmRzLmNsZWFyKCk7CgogICAgICAgIFByZXNldFtdIGFsbCA9IFByZXNldC52YWx1ZXMoKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGFsbC5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBQcmVzZXQgcHJlc2V0ID0gYWxsW2ldOwoKICAgICAgICAgICAgTWF0ZXJpYWxDYXJkVmlldyBjYXJkID0gbmV3IE1hdGVyaWFsQ2FyZFZpZXcodGhpcyk7CiAgICAgICAgICAgIGNhcmQuc2V0UmFkaXVzKGRwKDE4KSk7CiAgICAgICAgICAgIGNhcmQuc2V0Q2FyZEVsZXZhdGlvbigwZik7CiAgICAgICAgICAgIGNhcmQuc2V0Q2xpY2thYmxlKHRydWUpOwogICAgICAgICAgICBjYXJkLnNldEZvY3VzYWJsZSh0cnVlKTsKCiAgICAgICAgICAgIExpbmVhckxheW91dCBib3ggPSBuZXcgTGluZWFyTGF5b3V0KHRoaXMpOwogICAgICAgICAgICBib3guc2V0T3JpZW50YXRpb24oTGluZWFyTGF5b3V0LlZFUlRJQ0FMKTsKICAgICAgICAgICAgYm94LnNldFBhZGRpbmcoZHAoMTQpLCBkcCgxNCksIGRwKDE0KSwgZHAoMTQpKTsKCiAgICAgICAgICAgIFRleHRWaWV3IGJhZGdlID0gbmV3IFRleHRWaWV3KHRoaXMpOwogICAgICAgICAgICBiYWRnZS5zZXRUZXh0KHByZXNldC5nbHlwaCk7CiAgICAgICAgICAgIGJhZGdlLnNldFRleHRTaXplKDIwZik7CiAgICAgICAgICAgIGJhZGdlLnNldEdyYXZpdHkoR3Jhdml0eS5DRU5URVIpOwogICAgICAgICAgICBiYWRnZS5zZXRUeXBlZmFjZShUeXBlZmFjZS5ERUZBVUxUKTsKICAgICAgICAgICAgYm94LmFkZFZpZXcoYmFkZ2UsIG5ldyBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKGRwKDM4KSwgZHAoMzgpKSk7CgogICAgICAgICAgICBUZXh0VmlldyBuYW1lID0gbmV3IFRleHRWaWV3KHRoaXMpOwogICAgICAgICAgICBuYW1lLnNldFRleHQocHJlc2V0LnRpdGxlKTsKICAgICAgICAgICAgbmFtZS5zZXRUZXh0U2l6ZSgxNGYpOwogICAgICAgICAgICBuYW1lLnNldFR5cGVmYWNlKFR5cGVmYWNlLkRFRkFVTFQsIFR5cGVmYWNlLkJPTEQpOwogICAgICAgICAgICBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zIG5hbWVQYXJhbXMgPSBuZXcgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpOwogICAgICAgICAgICBuYW1lUGFyYW1zLnRvcE1hcmdpbiA9IGRwKDEwKTsKICAgICAgICAgICAgYm94LmFkZFZpZXcobmFtZSwgbmFtZVBhcmFtcyk7CgogICAgICAgICAgICBUZXh0VmlldyBkZXNjcmlwdGlvbiA9IG5ldyBUZXh0Vmlldyh0aGlzKTsKICAgICAgICAgICAgZGVzY3JpcHRpb24uc2V0VGV4dChwcmVzZXQuZGVzY3JpcHRpb24pOwogICAgICAgICAgICBkZXNjcmlwdGlvbi5zZXRUZXh0U2l6ZSgxMWYpOwogICAgICAgICAgICBkZXNjcmlwdGlvbi5zZXRUZXh0Q29sb3IoY29sb3IoUi5jb2xvci5tdXRlZCkpOwogICAgICAgICAgICBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zIGRlc2NyaXB0aW9uUGFyYW1zID0gbmV3IExpbmVhckxheW91dC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKTsKICAgICAgICAgICAgZGVzY3JpcHRpb25QYXJhbXMudG9wTWFyZ2luID0gZHAoMik7CiAgICAgICAgICAgIGJveC5hZGRWaWV3KGRlc2NyaXB0aW9uLCBkZXNjcmlwdGlvblBhcmFtcyk7CgogICAgICAgICAgICBjYXJkLmFkZFZpZXcoYm94LCBuZXcgVmlld0dyb3VwLkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpKTsKCiAgICAgICAgICAgIEdyaWRMYXlvdXQuTGF5b3V0UGFyYW1zIHBhcmFtcyA9IG5ldyBHcmlkTGF5b3V0LkxheW91dFBhcmFtcygpOwogICAgICAgICAgICBwYXJhbXMud2lkdGggPSAwOwogICAgICAgICAgICBwYXJhbXMuaGVpZ2h0ID0gVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQ7CiAgICAgICAgICAgIHBhcmFtcy5jb2x1bW5TcGVjID0gR3JpZExheW91dC5zcGVjKGkgJSAyLCAxZik7CiAgICAgICAgICAgIHBhcmFtcy5yb3dTcGVjID0gR3JpZExheW91dC5zcGVjKGkgLyAyKTsKICAgICAgICAgICAgcGFyYW1zLnNldE1hcmdpbnMoZHAoNSksIGRwKDUpLCBkcCg1KSwgZHAoNSkpOwogICAgICAgICAgICBwcmVzZXRHcmlkLmFkZFZpZXcoY2FyZCwgcGFyYW1zKTsKCiAgICAgICAgICAgIGNhcmQuc2V0T25DbGlja0xpc3RlbmVyKHYgLT4gc2VsZWN0UHJlc2V0KHByZXNldCkpOwogICAgICAgICAgICBwcmVzZXRDYXJkcy5hZGQobmV3IFByZXNldENhcmQocHJlc2V0LCBjYXJkLCBiYWRnZSwgbmFtZSkpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZvaWQgYnVpbGRUaW1lckJ1dHRvbnMoKSB7CiAgICAgICAgdGltZXJSb3cucmVtb3ZlQWxsVmlld3MoKTsKICAgICAgICB0aW1lckJ1dHRvbnMuY2xlYXIoKTsKCiAgICAgICAgZm9yIChpbnQgbWludXRlcyA6IFRJTUVSX09QVElPTlMpIHsKICAgICAgICAgICAgTWF0ZXJpYWxCdXR0b24gYnV0dG9uID0gbmV3IE1hdGVyaWFsQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIHRoaXMsIG51bGwsIGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5SLmF0dHIubWF0ZXJpYWxCdXR0b25PdXRsaW5lZFN0eWxlKTsKICAgICAgICAgICAgYnV0dG9uLnNldFRleHQobWludXRlcyA9PSAwID8gItCS0YvQutC7IiA6IFN0cmluZy52YWx1ZU9mKG1pbnV0ZXMpKTsKICAgICAgICAgICAgYnV0dG9uLnNldFRleHRTaXplKDEzZik7CiAgICAgICAgICAgIGJ1dHRvbi5zZXRBbGxDYXBzKGZhbHNlKTsKICAgICAgICAgICAgYnV0dG9uLnNldFR5cGVmYWNlKFR5cGVmYWNlLkRFRkFVTFQsIFR5cGVmYWNlLkJPTEQpOwogICAgICAgICAgICBidXR0b24uc2V0SW5zZXRUb3AoMCk7CiAgICAgICAgICAgIGJ1dHRvbi5zZXRJbnNldEJvdHRvbSgwKTsKICAgICAgICAgICAgYnV0dG9uLnNldE1pbldpZHRoKDApOwogICAgICAgICAgICBidXR0b24uc2V0TWluaW11bVdpZHRoKDApOwogICAgICAgICAgICBidXR0b24uc2V0UGFkZGluZygwLCAwLCAwLCAwKTsKICAgICAgICAgICAgYnV0dG9uLnNldENvcm5lclJhZGl1cyhkcCgyMikpOwogICAgICAgICAgICBidXR0b24uc2V0RWxldmF0aW9uKDBmKTsKICAgICAgICAgICAgYnV0dG9uLnNldFJpcHBsZUNvbG9yKENvbG9yU3RhdGVMaXN0LnZhbHVlT2YoMHgzM0E5QjhGRikpOwoKICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyBwYXJhbXMgPQogICAgICAgICAgICAgICAgICAgIG5ldyBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKDAsIGRwKDQ0KSwgMWYpOwogICAgICAgICAgICBwYXJhbXMuc2V0TWFyZ2lucyhkcCg0KSwgMCwgZHAoNCksIDApOwogICAgICAgICAgICB0aW1lclJvdy5hZGRWaWV3KGJ1dHRvbiwgcGFyYW1zKTsKCiAgICAgICAgICAgIGJ1dHRvbi5zZXRPbkNsaWNrTGlzdGVuZXIodiAtPiBzZWxlY3RUaW1lcihtaW51dGVzKSk7CiAgICAgICAgICAgIHRpbWVyQnV0dG9ucy5hZGQoYnV0dG9uKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJlcXVlc3ROb3RpZmljYXRpb25QZXJtaXNzaW9uKCkgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5USVJBTUlTVQogICAgICAgICAgICAgICAgJiYgQ29udGV4dENvbXBhdC5jaGVja1NlbGZQZXJtaXNzaW9uKHRoaXMsIE1hbmlmZXN0LnBlcm1pc3Npb24uUE9TVF9OT1RJRklDQVRJT05TKQogICAgICAgICAgICAgICAgIT0gUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVEKSB7CiAgICAgICAgICAgIHJlcXVlc3RQZXJtaXNzaW9ucyhuZXcgU3RyaW5nW117TWFuaWZlc3QucGVybWlzc2lvbi5QT1NUX05PVElGSUNBVElPTlN9LCA3KTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgZHAoZmxvYXQgdmFsdWUpIHsKICAgICAgICByZXR1cm4gTWF0aC5yb3VuZCh2YWx1ZSAqIGdldFJlc291cmNlcygpLmdldERpc3BsYXlNZXRyaWNzKCkuZGVuc2l0eSk7CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgY29sb3IoaW50IHJlc0lkKSB7CiAgICAgICAgcmV0dXJuIENvbnRleHRDb21wYXQuZ2V0Q29sb3IodGhpcywgcmVzSWQpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGNsYXNzIFByZXNldENhcmQgewogICAgICAgIGZpbmFsIFByZXNldCBwcmVzZXQ7CiAgICAgICAgZmluYWwgTWF0ZXJpYWxDYXJkVmlldyBjYXJkOwogICAgICAgIGZpbmFsIFRleHRWaWV3IGJhZGdlOwogICAgICAgIGZpbmFsIFRleHRWaWV3IG5hbWU7CgogICAgICAgIFByZXNldENhcmQoUHJlc2V0IHByZXNldCwgTWF0ZXJpYWxDYXJkVmlldyBjYXJkLCBUZXh0VmlldyBiYWRnZSwgVGV4dFZpZXcgbmFtZSkgewogICAgICAgICAgICB0aGlzLnByZXNldCA9IHByZXNldDsKICAgICAgICAgICAgdGhpcy5jYXJkID0gY2FyZDsKICAgICAgICAgICAgdGhpcy5iYWRnZSA9IGJhZGdlOwogICAgICAgICAgICB0aGlzLm5hbWUgPSBuYW1lOwogICAgICAgIH0KICAgIH0KfQo=
+package com.kochetov228.sleepnoise;
+
+import android.Manifest;
+import android.content.pm.PackageManager;
+import android.content.res.ColorStateList;
+import android.graphics.Typeface;
+import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.Gravity;
+import android.view.ViewGroup;
+import android.widget.GridLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
+
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.card.MaterialCardView;
+import com.google.android.material.slider.Slider;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+public class MainActivity extends AppCompatActivity {
+    private static final int[] TIMER_OPTIONS = {0, 15, 30, 60, 90};
+
+    private NoiseEngine engine;
+    private AppPrefs prefs;
+
+    private MaterialCardView playCard;
+    private ImageView playIcon;
+    private TextView playLabel;
+    private TextView currentPreset;
+    private TextView timerStatus;
+    private TextView volumeValue;
+    private Slider volumeSlider;
+    private GridLayout presetGrid;
+    private LinearLayout timerRow;
+
+    private final List<PresetCard> presetCards = new ArrayList<>();
+    private final List<MaterialButton> timerButtons = new ArrayList<>();
+
+    private final Handler ticker = new Handler(Looper.getMainLooper());
+    private final Runnable tickRunnable = new Runnable() {
+        @Override
+        public void run() {
+            updateTimerText();
+            if (engine.isPlaying()) {
+                ticker.postDelayed(this, 1000L);
+            }
+        }
+    };
+
+    private final NoiseEngine.Listener engineListener = this::refresh;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        engine = NoiseEngine.get(this);
+        prefs = new AppPrefs(this);
+
+        setContentView(R.layout.activity_main);
+
+        playCard = findViewById(R.id.playCard);
+        playIcon = findViewById(R.id.playIcon);
+        playLabel = findViewById(R.id.playLabel);
+        currentPreset = findViewById(R.id.currentPreset);
+        timerStatus = findViewById(R.id.timerStatus);
+        volumeValue = findViewById(R.id.volumeValue);
+        volumeSlider = findViewById(R.id.volumeSlider);
+        presetGrid = findViewById(R.id.presetGrid);
+        timerRow = findViewById(R.id.timerRow);
+
+        buildPresetCards();
+        buildTimerButtons();
+
+        engine.setPreset(prefs.getPreset());
+        engine.setVolume(prefs.getVolume() / 100f);
+        engine.setTimerMinutes(prefs.getTimerMinutes());
+
+        volumeSlider.setValue(prefs.getVolume());
+        volumeValue.setText(String.format(Locale.US, "%d%%", prefs.getVolume()));
+        volumeSlider.addOnChangeListener((slider, value, fromUser) -> {
+            int percent = Math.round(value);
+            engine.setVolume(percent / 100f);
+            prefs.setVolume(percent);
+            volumeValue.setText(String.format(Locale.US, "%d%%", percent));
+        });
+
+        playCard.setOnClickListener(v -> togglePlayback());
+
+        requestNotificationPermission();
+        refresh();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        engine.addListener(engineListener);
+        refresh();
+        startTicker();
+    }
+
+    @Override
+    protected void onPause() {
+        engine.removeListener(engineListener);
+        ticker.removeCallbacks(tickRunnable);
+        super.onPause();
+    }
+
+    private void togglePlayback() {
+        if (engine.isPlaying()) {
+            engine.pause();
+            NoiseService.stop(this);
+        } else {
+            engine.play();
+            NoiseService.start(this);
+        }
+        startTicker();
+        refresh();
+    }
+
+    private void selectPreset(Preset preset) {
+        engine.setPreset(preset);
+        prefs.setPreset(preset);
+        if (!engine.isPlaying()) {
+            engine.play();
+            NoiseService.start(this);
+        }
+        startTicker();
+        refresh();
+    }
+
+    private void selectTimer(int minutes) {
+        engine.setTimerMinutes(minutes);
+        prefs.setTimerMinutes(minutes);
+        if (engine.isPlaying()) {
+            NoiseService.update(this);
+        }
+        refresh();
+    }
+
+    private void startTicker() {
+        ticker.removeCallbacks(tickRunnable);
+        if (engine.isPlaying()) {
+            ticker.post(tickRunnable);
+        }
+    }
+
+    private void refresh() {
+        if (engine == null) return;
+        boolean playing = engine.isPlaying();
+
+        playIcon.setImageResource(playing ? R.drawable.ic_pause : R.drawable.ic_play);
+        playLabel.setText(playing ? "Пауза" : "Включить");
+        currentPreset.setText(engine.getPreset().title);
+
+        for (PresetCard item : presetCards) {
+            boolean selected = item.preset == engine.getPreset();
+            item.card.setStrokeWidth(dp(selected ? 2 : 1));
+            item.card.setStrokeColor(color(selected ? R.color.accent : R.color.stroke));
+            item.card.setCardBackgroundColor(color(selected ? R.color.surface_high : R.color.surface));
+
+            GradientDrawable badge = new GradientDrawable();
+            badge.setShape(GradientDrawable.OVAL);
+            badge.setColor(color(selected ? R.color.accent : R.color.surface_badge));
+            item.badge.setBackground(badge);
+            item.badge.setTextColor(color(selected ? R.color.bg : R.color.accent));
+            item.name.setTextColor(color(selected ? R.color.accent : R.color.text));
+        }
+
+        for (int i = 0; i < timerButtons.size(); i++) {
+            MaterialButton button = timerButtons.get(i);
+            boolean selected = TIMER_OPTIONS[i] == engine.getTimerMinutes();
+            if (selected) {
+                button.setBackgroundTintList(ColorStateList.valueOf(color(R.color.accent)));
+                button.setTextColor(color(R.color.bg));
+                button.setStrokeWidth(0);
+            } else {
+                button.setBackgroundTintList(ColorStateList.valueOf(android.graphics.Color.TRANSPARENT));
+                button.setTextColor(color(R.color.text));
+                button.setStrokeColor(ColorStateList.valueOf(color(R.color.stroke)));
+                button.setStrokeWidth(dp(1));
+            }
+        }
+
+        updateTimerText();
+    }
+
+    private void updateTimerText() {
+        int left = engine.getTimerSecondsLeft();
+        int minutes = engine.getTimerMinutes();
+
+        if (engine.isPlaying() && left >= 0) {
+            if (left <= 25) {
+                timerStatus.setText("Плавное затухание · " + format(left));
+            } else {
+                timerStatus.setText("Осталось " + format(left) + " · плавное затухание");
+            }
+        } else if (minutes > 0) {
+            timerStatus.setText("Таймер сна: " + minutes + " мин");
+        } else {
+            timerStatus.setText("Таймер выключен");
+        }
+    }
+
+    private static String format(int seconds) {
+        return String.format(Locale.US, "%d:%02d", seconds / 60, seconds % 60);
+    }
+
+    private void buildPresetCards() {
+        presetGrid.removeAllViews();
+        presetCards.clear();
+
+        Preset[] all = Preset.values();
+        for (int i = 0; i < all.length; i++) {
+            Preset preset = all[i];
+
+            MaterialCardView card = new MaterialCardView(this);
+            card.setRadius(dp(18));
+            card.setCardElevation(0f);
+            card.setClickable(true);
+            card.setFocusable(true);
+
+            LinearLayout box = new LinearLayout(this);
+            box.setOrientation(LinearLayout.VERTICAL);
+            box.setPadding(dp(14), dp(14), dp(14), dp(14));
+
+            TextView badge = new TextView(this);
+            badge.setText(preset.glyph);
+            badge.setTextSize(20f);
+            badge.setGravity(Gravity.CENTER);
+            badge.setTypeface(Typeface.DEFAULT);
+            box.addView(badge, new LinearLayout.LayoutParams(dp(38), dp(38)));
+
+            TextView name = new TextView(this);
+            name.setText(preset.title);
+            name.setTextSize(14f);
+            name.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+            LinearLayout.LayoutParams nameParams = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            nameParams.topMargin = dp(10);
+            box.addView(name, nameParams);
+
+            TextView description = new TextView(this);
+            description.setText(preset.description);
+            description.setTextSize(11f);
+            description.setTextColor(color(R.color.muted));
+            LinearLayout.LayoutParams descriptionParams = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            descriptionParams.topMargin = dp(2);
+            box.addView(description, descriptionParams);
+
+            card.addView(box, new ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+
+            GridLayout.LayoutParams params = new GridLayout.LayoutParams();
+            params.width = 0;
+            params.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+            params.columnSpec = GridLayout.spec(i % 2, 1f);
+            params.rowSpec = GridLayout.spec(i / 2);
+            params.setMargins(dp(5), dp(5), dp(5), dp(5));
+            presetGrid.addView(card, params);
+
+            card.setOnClickListener(v -> selectPreset(preset));
+            presetCards.add(new PresetCard(preset, card, badge, name));
+        }
+    }
+
+    private void buildTimerButtons() {
+        timerRow.removeAllViews();
+        timerButtons.clear();
+
+        for (int minutes : TIMER_OPTIONS) {
+            MaterialButton button = new MaterialButton(
+                    this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle);
+            button.setText(minutes == 0 ? "Выкл" : String.valueOf(minutes));
+            button.setTextSize(13f);
+            button.setAllCaps(false);
+            button.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+            button.setInsetTop(0);
+            button.setInsetBottom(0);
+            button.setMinWidth(0);
+            button.setMinimumWidth(0);
+            button.setPadding(0, 0, 0, 0);
+            button.setCornerRadius(dp(22));
+            button.setElevation(0f);
+            button.setRippleColor(ColorStateList.valueOf(0x33A9B8FF));
+
+            LinearLayout.LayoutParams params =
+                    new LinearLayout.LayoutParams(0, dp(44), 1f);
+            params.setMargins(dp(4), 0, dp(4), 0);
+            timerRow.addView(button, params);
+
+            button.setOnClickListener(v -> selectTimer(minutes));
+            timerButtons.add(button);
+        }
+    }
+
+    private void requestNotificationPermission() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                && ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 7);
+        }
+    }
+
+    private int dp(float value) {
+        return Math.round(value * getResources().getDisplayMetrics().density);
+    }
+
+    private int color(int resId) {
+        return ContextCompat.getColor(this, resId);
+    }
+
+    private static final class PresetCard {
+        final Preset preset;
+        final MaterialCardView card;
+        final TextView badge;
+        final TextView name;
+
+        PresetCard(Preset preset, MaterialCardView card, TextView badge, TextView name) {
+            this.preset = preset;
+            this.card = card;
+            this.badge = badge;
+            this.name = name;
+        }
+    }
+}

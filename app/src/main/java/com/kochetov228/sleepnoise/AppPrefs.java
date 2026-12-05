@@ -1,1 +1,38 @@
-cGFja2FnZSBjb20ua29jaGV0b3YyMjguc2xlZXBub2lzZTsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5TaGFyZWRQcmVmZXJlbmNlczsKCi8qKiBTbWFsbCBwZXJzaXN0ZW50IHNldHRpbmdzIHN0b3JlLiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgQXBwUHJlZnMgewogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIEZJTEUgPSAic2xlZXBub2lzZSI7CiAgICBwcml2YXRlIGZpbmFsIFNoYXJlZFByZWZlcmVuY2VzIHNwOwoKICAgIHB1YmxpYyBBcHBQcmVmcyhDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBzcCA9IGNvbnRleHQuZ2V0QXBwbGljYXRpb25Db250ZXh0KCkuZ2V0U2hhcmVkUHJlZmVyZW5jZXMoRklMRSwgQ29udGV4dC5NT0RFX1BSSVZBVEUpOwogICAgfQoKICAgIHB1YmxpYyBQcmVzZXQgZ2V0UHJlc2V0KCkgewogICAgICAgIHJldHVybiBQcmVzZXQuZnJvbU5hbWUoc3AuZ2V0U3RyaW5nKCJwcmVzZXQiLCBQcmVzZXQuUElOSy5uYW1lKCkpKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRQcmVzZXQoUHJlc2V0IHByZXNldCkgewogICAgICAgIHNwLmVkaXQoKS5wdXRTdHJpbmcoInByZXNldCIsIHByZXNldC5uYW1lKCkpLmFwcGx5KCk7CiAgICB9CgogICAgcHVibGljIGludCBnZXRWb2x1bWUoKSB7CiAgICAgICAgcmV0dXJuIHNwLmdldEludCgidm9sdW1lIiwgNjIpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFZvbHVtZShpbnQgdm9sdW1lKSB7CiAgICAgICAgc3AuZWRpdCgpLnB1dEludCgidm9sdW1lIiwgTWF0aC5tYXgoMCwgTWF0aC5taW4oMTAwLCB2b2x1bWUpKSkuYXBwbHkoKTsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldFRpbWVyTWludXRlcygpIHsKICAgICAgICByZXR1cm4gc3AuZ2V0SW50KCJ0aW1lciIsIDMwKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRUaW1lck1pbnV0ZXMoaW50IG1pbnV0ZXMpIHsKICAgICAgICBzcC5lZGl0KCkucHV0SW50KCJ0aW1lciIsIE1hdGgubWF4KDAsIG1pbnV0ZXMpKS5hcHBseSgpOwogICAgfQp9Cg==
+package com.kochetov228.sleepnoise;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+/** Small persistent settings store. */
+public final class AppPrefs {
+    private static final String FILE = "sleepnoise";
+    private final SharedPreferences sp;
+
+    public AppPrefs(Context context) {
+        sp = context.getApplicationContext().getSharedPreferences(FILE, Context.MODE_PRIVATE);
+    }
+
+    public Preset getPreset() {
+        return Preset.fromName(sp.getString("preset", Preset.PINK.name()));
+    }
+
+    public void setPreset(Preset preset) {
+        sp.edit().putString("preset", preset.name()).apply();
+    }
+
+    public int getVolume() {
+        return sp.getInt("volume", 62);
+    }
+
+    public void setVolume(int volume) {
+        sp.edit().putInt("volume", Math.max(0, Math.min(100, volume))).apply();
+    }
+
+    public int getTimerMinutes() {
+        return sp.getInt("timer", 30);
+    }
+
+    public void setTimerMinutes(int minutes) {
+        sp.edit().putInt("timer", Math.max(0, minutes)).apply();
+    }
+}
